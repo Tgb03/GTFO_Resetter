@@ -12,11 +12,11 @@ def check():
     #if not is_any_in_array("Cell", 0, 86, [0, 1, 2, 3, 5, 6, 7, 10, 11, 12]):
     #    return False
     #    
-    if not is_any_in_array("Cell", 0, 87, [0, 1, 7, 8]):
-        return False
+    # if not is_any_in_array("Cell", 0, 87, [0, 1, 7, 8]):
+    #     return False
         
-    if not is_any_in_array("Cell", 0, 88, [0, 1, 4, 6, 7]):
-        return False
+    #if not is_any_in_array("Cell", 0, 88, [0, 1, 4, 6, 7]):
+    #    return False
         
     if not is_any_in_array("Cell", 0, 89, [0, 1, 2, 3, 4, 8]):
         return False
