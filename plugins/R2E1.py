@@ -11,7 +11,4 @@ def check():
         (not is_any_in_array("Cell", 0, 599, [0, 1, 2, 3, 4, 11, 12])):
         return False
         
-    if not is_any_in_array("Cell", 0, 602, [0, 1, 2, 11, 14, 6, 7, 8, 15, 16, 21]):
-        return False
-        
-    return True
+    return is_any_in_array("Cell", 0, 602, [0, 1, 2, 11, 14, 6, 7, 8, 15, 16, 21])
